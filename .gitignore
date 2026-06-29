@@ -1,0 +1,13 @@
+.DS_Store
+.thumbnail
+Thumbs.db
+node_modules/
+*.log
+.vscode/
+.idea/
+
+# Original DC editor mockup files (kept locally, not deployed)
+DSP Invest Home.dc.html
+support.js
+screenshots/
+uploads/

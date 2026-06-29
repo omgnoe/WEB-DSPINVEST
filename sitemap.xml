@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dspinvest.lu/</loc>
+    <lastmod>2026-06-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dspinvest.lu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dspinvest.lu/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://dspinvest.lu/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dspinvest.lu/"/>
+  </url>
+  <url><loc>https://dspinvest.lu/services/sourcing.html</loc><lastmod>2026-06-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dspinvest.lu/services/renewable-energy.html</loc><lastmod>2026-06-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dspinvest.lu/services/e-mobility.html</loc><lastmod>2026-06-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dspinvest.lu/services/import-export-wholesale.html</loc><lastmod>2026-06-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dspinvest.lu/services/pharma-healthcare.html</loc><lastmod>2026-06-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dspinvest.lu/services/real-estate.html</loc><lastmod>2026-06-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
